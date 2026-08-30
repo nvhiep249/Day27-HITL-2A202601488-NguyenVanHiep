@@ -1,0 +1,10 @@
+[
+  {
+    "timestamp": "2026-08-30T08:51:55.928521",
+    "agent_id": "churn-risk-agent",
+    "action": "increase_credit_limit for CUST004: Increase credit limit by 50,000,000 VND",
+    "confidence": 0.96,
+    "reviewer_id": "manager_carol",
+    "decision": "reject"
+  }
+]
